@@ -41,6 +41,7 @@ Incentives are being explored to prevent malicious contributions to the model in
 ## List of readings
 
 * [A Cluster-Driven Adaptive Training Approach for Federated Learning](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9502390/)
+* [Comparative analysis of open-source federated learning frameworks - a literature-based survey and review](https://link.springer.com/article/10.1007/s13042-024-02234-z)
 * [DecentNeRFs: Decentralized Neural Radiance Fields from Crowdsourced Images](https://arxiv.org/abs/2403.13199)  
 * [DecentNeRFsGithub](https://zaidtas.github.io/decentnerfs/index.html).
 * [Flower](https://flower.ai/). A Friendly Federated Learning Framework. 
@@ -49,11 +50,17 @@ Incentives are being explored to prevent malicious contributions to the model in
 * [WAFFLE: Watermarking in Federated Learning](https://arxiv.org/abs/2008.07298)
 * [ZAMA](https://www.zama.ai/privacy-preserving-machine-learning-using-fully-homomorphic-encryption). Use Zama Concrete ML to leverage the power of Machine Learning while ensuring your users' privacy and data security with Fully Homomorphic Encryption (FHE). 
 
-
-
 ## References
 
 * [What is federated learning?](https://research.ibm.com/blog/what-is-federated-learning). IBM Research.
 * [Federated Learning](https://en.wikipedia.org/wiki/Federated_learning). Wikipedia article. 
 * [What is Federated Learning?](https://blogs.nvidia.com/blog/what-is-federated-learning/). NVIDIA.
+
+***
+
+Updated 07-03-2024 (C. Lizárraga)
+
+[DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona.
+
+ [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
